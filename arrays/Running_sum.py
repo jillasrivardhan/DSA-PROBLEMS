@@ -1,6 +1,8 @@
 
-
+# --------------------------------------
+# RUNNING SUM OF 1D ARRAY
 # PREFIX SUM PATTERN IS USED
+# --------------------------------------
 
 # This problem is about finding the  Running sum of an array. 
 
@@ -17,7 +19,8 @@ def running_sum(arr: list[int]) -> list[int]:
     return new_list
 
 running_sum([1,2,3,4,5])
-print(running_sum([1,2,3,4,5]))  # Output: [1, 3, 6, 10, 15]
+print(running_sum([1,2,3,4,5]))  
+
 # arr = [1,2,3,4,5]
 
 # sum = 0

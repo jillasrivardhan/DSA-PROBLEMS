@@ -1,5 +1,7 @@
 
-# THIS IS AN RICHEST CUSTOMER WEALTH PROBLEM
+# ------------------------------------------
+# RICHEST CUSTOMER WEALTH PROBLEM
+# ------------------------------------------
 
 # This finds the sum of each customer i.e, the inner lists.The highest sum of list becomes the rich customer.
 
