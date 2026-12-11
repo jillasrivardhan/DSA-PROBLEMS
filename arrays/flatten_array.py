@@ -2,14 +2,6 @@
 # FLATTENING AN ARRAY
 # -------------------------------------------
 
-# arr = [[1,2,3],[3,4,5]]
-
-# new = []
-# for i in arr:
-#   if type(i) is list:
-#     for j in i:
-#       new.append(j)
-# print(new)
 
 def flatten(arr: list[arr]) -> list:
     new = []
@@ -22,3 +14,15 @@ def flatten(arr: list[arr]) -> list:
     return sorted(new)
 
 print(flatten([12,13,[1,2,3],[3,4,5]]))
+
+
+
+
+# arr = [[1,2,3],[3,4,5]]
+
+# new = []
+# for i in arr:
+#   if type(i) is list:
+#     for j in i:
+#       new.append(j)
+# print(new)
